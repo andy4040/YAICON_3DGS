@@ -5,6 +5,13 @@ Built on [GLINT](https://github.com/youngju-na/GLINT), our model represents a sc
 
 In glass scenes, reflections can be learned as objects behind the glass or as colors attached to its surface. We separate scene geometry and color from the surfaces that determine reflection and transmission paths.
 
+## Team
+
+| 역할 | 이름 |
+|:--|:--|
+| 팀장 | 황태웅 |
+| 팀원 | 이재은, 이상윤, 황종서 |
+
 ## Model
 
 GLINT separates interface, transmission, and reflection Gaussians. Our optical GS generates reflected and transmitted rays, both of which query the same general GS for color.
